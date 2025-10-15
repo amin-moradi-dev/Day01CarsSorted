@@ -1,0 +1,10 @@
+Audi A8;2.2;2012
+Toyota Corolla;1.8;2020
+BMW X5;3.0;2018
+Ford Focus;1.6;2015
+Honda Civic;1.8;2020
+Mercedes C200;2.0;2019
+Mazda 3;2.0;2017
+Nissan Altima;2.5;2018
+Tesla Model 3;0.0;2021
+Audi A6;2.5;2012
